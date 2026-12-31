@@ -3,6 +3,8 @@
 **BSc (Hons) Computer Science (Artificial Intelligence) dissertation project**  
 Mustafa Alhawamdeh · Cardiff Metropolitan University
 
+Original dissertation: *An Explainable AI-Based Educational Decision-Support System for Diagnostic Reasoning* (2026).
+
 A full-stack research-oriented educational sandbox exploring transparent AI-assisted diagnostic reasoning, initial human judgment, and post-decision comparison. The portfolio edition is derived from the original GP AI Dashboard dissertation source; it is separate from the author's current PhD research.
 
 > **Educational software only.** The cases, accounts, and model evaluation are synthetic. This is not a validated clinical decision-support system, medical device, diagnostic service, or patient-record system. Do not enter real patient data or use its outputs for healthcare decisions.
@@ -19,6 +21,16 @@ A full-stack research-oriented educational sandbox exploring transparent AI-assi
 
 ![Training workspace](docs/training-desktop.jpg)
 ![Model comparison](docs/models-desktop.jpg)
+
+### Learning analytics and geospatial visualisation
+
+![Analytics dashboard](docs/analytics-desktop.jpg)
+
+*Actual dashboard with 24 programmatically generated synthetic comparison attempts: 16 matches and 8 differences. These are demo records, not human participant results.*
+
+![Illustrative disease heatmap](docs/heatmap-desktop.jpg)
+
+*Actual interactive Leaflet map with 12 fictional case records at four approximate postcode-area centroids. The map uses OpenStreetMap tiles (© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)); it does not represent real diagnoses, prevalence or patient addresses.*
 
 ## Run locally
 

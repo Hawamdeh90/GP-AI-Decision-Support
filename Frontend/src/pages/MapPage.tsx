@@ -218,11 +218,9 @@ export default function MapPage() {
 
   return (
     <div className="p-6 space-y-4">
-      <h1 className="text-xl font-semibold mb-1">Disease Map</h1>
+      <h1 className="text-xl font-semibold mb-1">Illustrative Disease Heatmap</h1>
       <p className="text-sm text-gray-600 mb-2">
-        This map shows anonymised clusters of diagnoses using approximate
-        postcode centroids. Use it to spot patterns such as areas with more
-        Influenza, UTI or Gastroenteritis cases.
+        Fictional case labels are aggregated at approximate postcode-area centroids. Explore the demonstration distribution with markers and heatmap; this is not real disease surveillance.
       </p>
 
       {/* Controls */}
@@ -386,12 +384,12 @@ export default function MapPage() {
         <div>
           <div className="font-semibold">Summary</div>
           <div>Total map cases: {totalCases}</div>
-          <div>Distinct locations: {cases.length}</div>
+          <div>Distinct postcode-area centroids: {new Set(cases.map(c => `${c.lat},${c.lng}`)).size}</div>
         </div>
 
         {diagnosisCounts.length > 0 && (
           <div>
-            <div className="font-semibold">Top diagnoses on map</div>
+            <div className="font-semibold">Top fictional labels on map</div>
             <ul>
               {diagnosisCounts.slice(0, 5).map(([name, count]) => (
                 <li key={name}>
@@ -403,8 +401,7 @@ export default function MapPage() {
         )}
 
         <div className="text-gray-500">
-          Note: locations are approximate postcode centroids for teaching
-          purposes only and do not represent exact patient addresses.
+          Note: all records are fictional; locations are approximate teaching centroids, not patient addresses or real prevalence.
         </div>
       </div>
     </div>

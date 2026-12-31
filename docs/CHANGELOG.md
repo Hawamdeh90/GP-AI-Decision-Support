@@ -8,3 +8,8 @@
 - Polished the sign-in page, educational safety banner, responsive navigation, Tailwind support, frontend package lock and typechecking.
 - Added local API regression tests, GitHub Actions and reproducibility/methodology documentation.
 - No real patient data, clinical-validation claim or current PhD experiment included.
+
+## Documentation follow-up — 2026-12-31
+
+- Added refreshed screenshots inspired by original dissertation Figures 11–12, rendered with simulated attempts and fictional records.
+- Corrected heatmap summary to count unique postcode-area centroids rather than label/location pairs, and made the illustrative scope explicit.

@@ -5,7 +5,7 @@ Mustafa Alhawamdeh · Cardiff Metropolitan University
 
 Original dissertation: *An Explainable AI-Based Educational Decision-Support System for Diagnostic Reasoning* (2026).
 
-A full-stack research-oriented educational sandbox exploring transparent AI-assisted diagnostic reasoning, initial human judgment, and post-decision comparison. The portfolio edition is derived from the original GP AI Dashboard dissertation source; it is separate from the author's current PhD research.
+For my BSc dissertation, I developed GP AI Dashboard to explore how explainable AI could support diagnostic reasoning in an educational setting. Learners make their own assessment before seeing AI feedback, allowing them to compare their reasoning with the system's suggestions. This repository is a refined portfolio edition of that project, with synthetic data, improved security controls and a reproducible model comparison.
 
 > **Educational software only.** The cases, accounts, and model evaluation are synthetic. This is not a validated clinical decision-support system, medical device, diagnostic service, or patient-record system. Do not enter real patient data or use its outputs for healthcare decisions.
 
@@ -86,7 +86,7 @@ cd Backend
 python evaluate_models.py
 ```
 
-This builds 900 synthetic examples (18 labels × 50) using seeded template-based generation (seed 42), fits the two ML baselines on a stratified 720-case training split and evaluates all three predictors on the 180-case holdout. Metrics are measured from the generated labels; precision, recall and F1 are macro averaged. The generator shares the heuristic's teaching templates; this is **not an independent external validation** or evidence of diagnostic performance on patients. Results may vary if dependencies or generator settings change. The new evaluation is a portfolio extension, not a retrospective claim about the submitted dissertation's results.
+This builds 900 synthetic examples (18 labels × 50) using seeded template-based generation (seed 42), fits the two ML baselines on a stratified 720-case training split and evaluates all three predictors on the 180-case holdout. Metrics are measured from the generated labels; precision, recall and F1 are macro averaged. The generator shares the heuristic's teaching templates; this is **not an independent external validation** or evidence of diagnostic performance on patients. Results may vary if dependencies or generator settings change. I added this evaluation for the portfolio edition; it does not represent the results of my submitted dissertation.
 
 | Model | Holdout accuracy | Macro F1 |
 |---|---:|---:|
@@ -111,4 +111,4 @@ Automated tests cover unauthenticated endpoints, role separation, CSRF, untruste
 
 ## Academic integrity and scope
 
-Original dissertation implementation and portfolio edition are distinguished in [CHANGELOG](docs/CHANGELOG.md). The original artifact remains unchanged and private. The portfolio does not report the original participant records, dissertation outcome metrics, private clinical data or unpublished doctoral experiments. The source is made available for inspection; no open-source redistribution licence is asserted for the author's code. Third-party packages retain their own licences.
+The [CHANGELOG](docs/CHANGELOG.md) distinguishes my original dissertation implementation from this portfolio edition. I have kept the original project private and unchanged. No original participant records, dissertation outcome metrics, private clinical data or unpublished doctoral experiments are included. The source is available for inspection; I have not granted an open-source redistribution licence for it. Third-party packages retain their own licences.

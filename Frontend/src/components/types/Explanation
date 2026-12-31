@@ -1,0 +1,18 @@
+export interface ExplanationFeature {
+  name: string;
+  importance: number;
+}
+
+export interface Explanation {
+  key_features?: ExplanationFeature[];
+  learning_points?: string[];
+  key_symptoms_present?: string[];
+  about?: string;
+  explanation_text?: string;
+  explanation?: string;
+  most_influential_factors?: {
+    label?: string;
+    feature?: string;
+    importance?: number;
+  }[];
+}

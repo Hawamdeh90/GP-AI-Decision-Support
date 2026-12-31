@@ -1,0 +1,356 @@
+{
+  "success": true,
+  "seed": 42,
+  "train_size": 720,
+  "test_size": 180,
+  "data_origin": "synthetic teaching templates (shared with heuristic; not independent clinical evidence)",
+  "overall": [
+    {
+      "model_id": "rule_based",
+      "accuracy": 0.5,
+      "precision": 0.5286085211085211,
+      "recall": 0.5,
+      "f1": 0.4577589846659259
+    },
+    {
+      "model_id": "ml_logreg",
+      "accuracy": 0.65,
+      "precision": 0.634677051343718,
+      "recall": 0.65,
+      "f1": 0.6351037618200089
+    },
+    {
+      "model_id": "ml_rf",
+      "accuracy": 0.6722222222222223,
+      "precision": 0.6630223171889839,
+      "recall": 0.6722222222222223,
+      "f1": 0.6618738959806623
+    }
+  ],
+  "per_diagnosis": [
+    {
+      "diagnosis": "Allergic Rhinitis",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.0
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.5
+        }
+      ]
+    },
+    {
+      "diagnosis": "Anxiety / Panic Attack",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.8
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.8
+        }
+      ]
+    },
+    {
+      "diagnosis": "Appendicitis",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.4
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.5
+        }
+      ]
+    },
+    {
+      "diagnosis": "Asthma",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.7
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.6
+        }
+      ]
+    },
+    {
+      "diagnosis": "Bronchitis",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.0
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.6
+        }
+      ]
+    },
+    {
+      "diagnosis": "COVID-19",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.4
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.2
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.3
+        }
+      ]
+    },
+    {
+      "diagnosis": "Common Cold",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.6
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.6
+        }
+      ]
+    },
+    {
+      "diagnosis": "Diabetes",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.2
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.9
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.9
+        }
+      ]
+    },
+    {
+      "diagnosis": "Gastroenteritis",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 1.0
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 1.0
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 1.0
+        }
+      ]
+    },
+    {
+      "diagnosis": "Hypertension",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.6
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.9
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.9
+        }
+      ]
+    },
+    {
+      "diagnosis": "Influenza",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 1.0
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.8
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.8
+        }
+      ]
+    },
+    {
+      "diagnosis": "Kidney Infection (Pyelonephritis)",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.1
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.6
+        }
+      ]
+    },
+    {
+      "diagnosis": "Migraine",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.8
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.9
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.9
+        }
+      ]
+    },
+    {
+      "diagnosis": "Otitis Media",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.2
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.6
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.6
+        }
+      ]
+    },
+    {
+      "diagnosis": "Pneumonia",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.9
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.9
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.9
+        }
+      ]
+    },
+    {
+      "diagnosis": "Sepsis",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.1
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.2
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.1
+        }
+      ]
+    },
+    {
+      "diagnosis": "Sinusitis",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 0.5
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.9
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.9
+        }
+      ]
+    },
+    {
+      "diagnosis": "UTI",
+      "support": 10,
+      "metrics": [
+        {
+          "model_id": "rule_based",
+          "accuracy": 1.0
+        },
+        {
+          "model_id": "ml_logreg",
+          "accuracy": 0.6
+        },
+        {
+          "model_id": "ml_rf",
+          "accuracy": 0.6
+        }
+      ]
+    }
+  ]
+}

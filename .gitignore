@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite*
+instance/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+.DS_Store
